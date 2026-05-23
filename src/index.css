@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Be Vietnam Pro", serif;
+
+  --color-primary: #f1b31c; /* Golden Yellow from Logo */
+  --color-primary-container: #008037; /* Green from Logo */
+  --color-on-primary: #2e3192; /* Dark Blue text on Yellow background */
+  
+  --color-secondary: #2e3192; /* Dark Blue from Logo */
+  --color-secondary-container: #fdd79a;
+  --color-on-secondary-container: #785c2b;
+
+  --color-surface: #faf8ff;
+  --color-surface-container-low: #f3f2ff;
+  --color-surface-container-high: #e4e7ff;
+  --color-surface-container-highest: #dce1ff;
+  --color-surface-container-lowest: #ffffff;
+  
+  --color-on-surface: #2e3192; /* Using the Blue for text */
+  --color-on-surface-variant: #58595b;
+  
+  --color-outline-variant: #bdcab9;
+
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+}
+
+.glass-effect {
+  @apply bg-surface-container-highest/70 backdrop-blur-xl;
+}
+
+.editorial-shadow {
+  box-shadow: 0 20px 40px rgba(5, 22, 75, 0.06);
+}
+
+.tonal-transition {
+  @apply transition-colors duration-500;
+}
